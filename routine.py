@@ -16,4 +16,4 @@ print("I play with my friends in the evening.")
 print("I study for 2 hours at night.")
 
 # Calculating total study time in a week
-print("Total study hours in a week:", 2 * 7)
+print("Total study hours in a week:", 2 * 7)                                                                                                                                                    
